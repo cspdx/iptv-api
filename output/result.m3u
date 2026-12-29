@@ -1,293 +1,133 @@
 #EXTM3U x-tvg-url="http://gh.qninq.cn/https://raw.githubusercontent.com/cspdx/iptv-api/refs/heads/master/output/epg/epg.gz"
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="http://10.1.0.14:5180/logo/CCTV1.png" group-title="🕘️更新时间",2026-12-21 04:31:55
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225777/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="http://10.1.0.14:5180/logo/CCTV1.png" group-title="央视频道",CCTV1
+#EXTINF:-1 tvg-id="channel-6ec9094c7378ffb0e8b8bdf96f0ad1ee" tvg-name="CCTV1" tvg-logo="http://192.168.31.50:17870/api/logo/id/86" group-title="央视频道",CCTV1
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225777/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="http://10.1.0.14:5180/logo/CCTV1.png" group-title="央视频道",CCTV1
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225726/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="http://10.1.0.14:5180/logo/CCTV1.png" group-title="央视频道",CCTV1
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226030/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV2" tvg-logo="http://10.1.0.14:5180/logo/CCTV2.png" group-title="央视频道",CCTV2
+#EXTINF:-1 tvg-id="channel-770b10ae8f6735c01ad7a875b841a8c6" tvg-name="CCTV2" tvg-logo="http://192.168.31.50:17870/api/logo/id/95" group-title="央视频道",CCTV2
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225706/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV3" tvg-logo="http://10.1.0.14:5180/logo/CCTV3.png" group-title="央视频道",CCTV3
+#EXTINF:-1 tvg-id="channel-fcb8bb4cf3089cf1a9672b98aa968a5e" tvg-name="CCTV3" tvg-logo="http://192.168.31.50:17870/api/logo/id/96" group-title="央视频道",CCTV3
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226040/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV3" tvg-logo="http://10.1.0.14:5180/logo/CCTV3.png" group-title="央视频道",CCTV3
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226008/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="http://10.1.0.14:5180/logo/CCTV4.png" group-title="央视频道",CCTV4
+#EXTINF:-1 tvg-id="channel-427d7c86326ddde4e0d4bc33ddbb2828" tvg-name="CCTV4" tvg-logo="http://192.168.31.50:17870/api/logo/id/98" group-title="央视频道",CCTV4
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225779/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="http://10.1.0.14:5180/logo/CCTV4.png" group-title="央视频道",CCTV4
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225744/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV5" tvg-logo="http://10.1.0.14:5180/logo/CCTV5.png" group-title="央视频道",CCTV5
+#EXTINF:-1 tvg-id="channel-2cb64e3d85964694012bcc7253ac8cfe" tvg-name="CCTV5" tvg-logo="http://192.168.31.50:17870/api/logo/id/105" group-title="央视频道",CCTV5
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226024/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV5" tvg-logo="http://10.1.0.14:5180/logo/CCTV5.png" group-title="央视频道",CCTV5
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226043/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV6" tvg-logo="http://10.1.0.14:5180/logo/CCTV6.png" group-title="央视频道",CCTV6
+#EXTINF:-1 tvg-id="channel-8e33b14113dfba134fd6456d4be6583e" tvg-name="CCTV6" tvg-logo="http://192.168.31.50:17870/api/logo/id/106" group-title="央视频道",CCTV6
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226011/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV6" tvg-logo="http://10.1.0.14:5180/logo/CCTV6.png" group-title="央视频道",CCTV6
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226046/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV7" tvg-logo="http://10.1.0.14:5180/logo/CCTV7.png" group-title="央视频道",CCTV7
+#EXTINF:-1 tvg-id="channel-08ff80b3ef98a97664f9ebde297e593f" tvg-name="CCTV7" tvg-logo="http://192.168.31.50:17870/api/logo/id/107" group-title="央视频道",CCTV7
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225745/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV8" tvg-logo="http://10.1.0.14:5180/logo/CCTV8.png" group-title="央视频道",CCTV8
+#EXTINF:-1 tvg-id="channel-6e5e55009e1e676fe773c1165c25f24b" tvg-name="CCTV8" tvg-logo="http://192.168.31.50:17870/api/logo/id/108" group-title="央视频道",CCTV8
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226005/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV8" tvg-logo="http://10.1.0.14:5180/logo/CCTV8.png" group-title="央视频道",CCTV8
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226060/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV9" tvg-logo="http://10.1.0.14:5180/logo/CCTV9.png" group-title="央视频道",CCTV9
+#EXTINF:-1 tvg-id="channel-7f020b9040c393faa3cefd9714a807f9" tvg-name="CCTV9" tvg-logo="http://192.168.31.50:17870/api/logo/id/110" group-title="央视频道",CCTV9
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226031/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV10" tvg-logo="http://10.1.0.14:5180/logo/CCTV10.png" group-title="央视频道",CCTV10
+#EXTINF:-1 tvg-id="channel-26262742edd923f550d0dc4007ce1f1b" tvg-name="CCTV10" tvg-logo="http://192.168.31.50:17870/api/logo/id/87" group-title="央视频道",CCTV10
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225685/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV11" tvg-logo="http://10.1.0.14:5180/logo/CCTV11.png" group-title="央视频道",CCTV11
+#EXTINF:-1 tvg-id="channel-6f817a7b3fcbc70a4665bf71f2476337" tvg-name="CCTV11" tvg-logo="http://192.168.31.50:17870/api/logo/id/88" group-title="央视频道",CCTV11
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225746/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV12" tvg-logo="http://10.1.0.14:5180/logo/CCTV12.png" group-title="央视频道",CCTV12
+#EXTINF:-1 tvg-id="channel-3aedc06abc76a2abd0c216781afee12c" tvg-name="CCTV12" tvg-logo="http://192.168.31.50:17870/api/logo/id/89" group-title="央视频道",CCTV12
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225747/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV13" tvg-logo="http://10.1.0.14:5180/logo/CCTV13.png" group-title="央视频道",CCTV13
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225748/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV14" tvg-logo="http://10.1.0.14:5180/logo/CCTV14.png" group-title="央视频道",CCTV14
+#EXTINF:-1 tvg-id="channel-1a86eee047c2288e47d3be172d213f4e" tvg-name="CCTV14" tvg-logo="http://192.168.31.50:17870/api/logo/id/91" group-title="央视频道",CCTV14
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225727/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV15" tvg-logo="http://10.1.0.14:5180/logo/CCTV15.png" group-title="央视频道",CCTV15
+#EXTINF:-1 tvg-id="channel-74652f2e2cae1294e6da173d1f79fed6" tvg-name="CCTV13" tvg-logo="http://192.168.31.50:17870/api/logo/id/90" group-title="央视频道",CCTV13
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225748/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="channel-6539b33ac40eff18cbda540d27176c4e" tvg-name="CCTV15" tvg-logo="http://192.168.31.50:17870/api/logo/id/92" group-title="央视频道",CCTV15
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225749/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV16" tvg-logo="http://10.1.0.14:5180/logo/CCTV16.png" group-title="央视频道",CCTV16
+#EXTINF:-1 tvg-id="channel-7cf2983993da833c5452982ddd8e1ee1" tvg-name="CCTV16" tvg-logo="http://192.168.31.50:17870/api/logo/id/93" group-title="央视频道",CCTV16
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226356/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV17" tvg-logo="http://10.1.0.14:5180/logo/CCTV17.png" group-title="央视频道",CCTV17
+#EXTINF:-1 tvg-id="channel-0d07cbd781d7b187ffd81c69e5773dc8" tvg-name="CCTV17" tvg-logo="http://192.168.31.50:17870/api/logo/id/94" group-title="央视频道",CCTV17
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226027/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV" tvg-logo="http://10.1.0.14:5180/logo/CCTV.png" group-title="央视频道",CCTV
+#EXTINF:-1 tvg-id="live-19" tvg-name="CCTV" tvg-logo="http://192.168.31.50:17870/api/logo/id/101" group-title="央视频道",CCTV
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226348/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="http://10.1.0.14:5180/logo/CCTV兵器科技.png" group-title="央视频道",CCTV兵器科技
+#EXTINF:-1 tvg-id="channel-4879199861a747697b7bae79fe4b4a98" tvg-name="CCTV兵器科技" tvg-logo="http://192.168.31.50:17870/api/logo/id/1302" group-title="央视频道",CCTV兵器科技
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225676/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="http://10.1.0.14:5180/logo/CCTV电视指南.png" group-title="央视频道",CCTV电视指南
+#EXTINF:-1 tvg-id="channel-731bc01e1705fd672dd0c01f5e78643e" tvg-name="CCTV电视指南" tvg-logo="http://192.168.31.50:17870/api/logo/id/2554" group-title="央视频道",CCTV电视指南
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225673/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="http://10.1.0.14:5180/logo/CCTV第一剧场.png" group-title="央视频道",CCTV第一剧场
+#EXTINF:-1 tvg-id="channel-8391a43d8ed3ae09b440d2603ec6fe23" tvg-name="CCTV第一剧场" tvg-logo="http://192.168.31.50:17870/api/logo/id/2624" group-title="央视频道",CCTV第一剧场
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225702/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="http://10.1.0.14:5180/logo/CCTV风云剧场.png" group-title="央视频道",CCTV风云剧场
+#EXTINF:-1 tvg-id="channel-f0fd16507ab09cd236abbd65e72724b3" tvg-name="CCTV风云剧场" tvg-logo="http://192.168.31.50:17870/api/logo/id/2972" group-title="央视频道",CCTV风云剧场
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225700/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="http://10.1.0.14:5180/logo/CCTV风云音乐.png" group-title="央视频道",CCTV风云音乐
+#EXTINF:-1 tvg-id="channel-be3b3e43959046273b92bd8403ce4952" tvg-name="CCTV风云音乐" tvg-logo="http://192.168.31.50:17870/api/logo/id/2974" group-title="央视频道",CCTV风云音乐
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225698/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="http://10.1.0.14:5180/logo/CCTV风云足球.png" group-title="央视频道",CCTV风云足球
+#EXTINF:-1 tvg-id="channel-7206c675217297829e1baccad121c85c" tvg-name="CCTV风云足球" tvg-logo="http://192.168.31.50:17870/api/logo/id/2973" group-title="央视频道",CCTV风云足球
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225734/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="http://10.1.0.14:5180/logo/CCTV高尔夫网球.png" group-title="央视频道",CCTV高尔夫网球
+#EXTINF:-1 tvg-id="channel-aa87916423405cc8ba2aaa74f20cfbb0" tvg-name="CCTV高尔夫网球" tvg-logo="http://192.168.31.50:17870/api/logo/id/2993" group-title="央视频道",CCTV高尔夫网球
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225674/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="http://10.1.0.14:5180/logo/CCTV怀旧剧场.png" group-title="央视频道",CCTV怀旧剧场
+#EXTINF:-1 tvg-id="channel-5520fea39dbc16e1b3c3b564807b5d5f" tvg-name="CCTV怀旧剧场" tvg-logo="http://192.168.31.50:17870/api/logo/id/1992" group-title="央视频道",CCTV怀旧剧场
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225765/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV老故事" tvg-logo="http://10.1.0.14:5180/logo/CCTV老故事.png" group-title="央视频道",CCTV老故事
+#EXTINF:-1 tvg-id="channel-042729e3803d6e450bd156d7c8f5553b" tvg-name="CCTV老故事" tvg-logo="http://192.168.31.50:17870/api/logo/id/2675" group-title="央视频道",CCTV老故事
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225677/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="http://10.1.0.14:5180/logo/CCTV女性时尚.png" group-title="央视频道",CCTV女性时尚
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225699/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="http://10.1.0.14:5180/logo/CCTV世界地理.png" group-title="央视频道",CCTV世界地理
+#EXTINF:-1 tvg-id="channel-b6abaacd8da968c4be19f69f96f10c3a" tvg-name="CCTV世界地理" tvg-logo="http://192.168.31.50:17870/api/logo/id/1121" group-title="央视频道",CCTV世界地理
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225733/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV中学生" tvg-logo="http://10.1.0.14:5180/logo/CCTV中学生.png" group-title="央视频道",CCTV中学生
+#EXTINF:-1 tvg-id="channel-b512d856ded8d3aca3776c6e387c1751" tvg-name="CCTV女性时尚" tvg-logo="http://192.168.31.50:17870/api/logo/id/1770" group-title="央视频道",CCTV女性时尚
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225699/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="channel-2f043d84924702190ab0dc2defe84669" tvg-name="CCTV中学生" tvg-logo="http://192.168.31.50:17870/api/logo/id/1178" group-title="央视频道",CCTV中学生
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225663/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV新科动漫" tvg-logo="http://10.1.0.14:5180/logo/CCTV新科动漫.png" group-title="央视频道",CCTV新科动漫
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225678/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="http://10.1.0.14:5180/logo/CCTV央视文化精品.png" group-title="央视频道",CCTV央视文化精品
+#EXTINF:-1 tvg-id="channel-36a5783b1de1b8e3bb950e17d9fbff4e" tvg-name="CCTV央视文化精品" tvg-logo="http://192.168.31.50:17870/api/logo/id/1764" group-title="央视频道",CCTV央视文化精品
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225675/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN" tvg-logo="http://10.1.0.14:5180/logo/CGTN.png" group-title="央视频道",CGTN
+#EXTINF:-1 tvg-id="channel-2905278f1cf9479e98c22ff1340c0fb5" tvg-name="CGTN" tvg-logo="http://192.168.31.50:17870/api/logo/id/124" group-title="央视频道",CGTN
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225664/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN记录" tvg-logo="http://10.1.0.14:5180/logo/CGTN记录.png" group-title="央视频道",CGTN记录
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225670/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="http://10.1.0.14:5180/logo/CGTN法语.png" group-title="央视频道",CGTN法语
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225665/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="http://10.1.0.14:5180/logo/CGTN西班牙语.png" group-title="央视频道",CGTN西班牙语
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225666/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN阿拉伯语" tvg-logo="http://10.1.0.14:5180/logo/CGTN阿拉伯语.png" group-title="央视频道",CGTN阿拉伯语
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225669/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="http://10.1.0.14:5180/logo/CGTN俄语.png" group-title="央视频道",CGTN俄语
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225667/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CETV-1" tvg-logo="http://10.1.0.14:5180/logo/CETV-1.png" group-title="央视频道",CETV-1
+#EXTINF:-1 tvg-id="channel-82f1a04fa6bdfd4259da1a6456386574" tvg-name="CETV-1" tvg-logo="http://192.168.31.50:17870/api/logo/id/119" group-title="央视频道",CETV-1
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225723/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="http://10.1.0.14:5180/logo/CETV早期教育.png" group-title="央视频道",CETV早期教育
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225679/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="http://10.1.0.14:5180/logo/湖南卫视.png" group-title="卫视频道",湖南卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226354/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="http://10.1.0.14:5180/logo/湖南卫视.png" group-title="卫视频道",湖南卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226004/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="http://10.1.0.14:5180/logo/湖南卫视.png" group-title="卫视频道",湖南卫视
+#EXTINF:-1 tvg-id="channel-87d16fb28b9698ed68a3594a7bb66c35" tvg-name="湖南卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2442" group-title="卫视频道",湖南卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225707/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="http://10.1.0.14:5180/logo/湖南卫视.png" group-title="卫视频道",湖南卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225778/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="http://10.1.0.14:5180/logo/江苏卫视.png" group-title="卫视频道",江苏卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226357/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="http://10.1.0.14:5180/logo/江苏卫视.png" group-title="卫视频道",江苏卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226029/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="http://10.1.0.14:5180/logo/江苏卫视.png" group-title="卫视频道",江苏卫视
+#EXTINF:-1 tvg-id="channel-16c15831686e751da204a47bd96a832b" tvg-name="江苏卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2245" group-title="卫视频道",江苏卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225751/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="http://10.1.0.14:5180/logo/北京卫视.png" group-title="卫视频道",北京卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226359/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="http://10.1.0.14:5180/logo/北京卫视.png" group-title="卫视频道",北京卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226049/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="http://10.1.0.14:5180/logo/北京卫视.png" group-title="卫视频道",北京卫视
+#EXTINF:-1 tvg-id="channel-4f2be1dd6cb7952a54f55999e28bd9da" tvg-name="北京卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1358" group-title="卫视频道",北京卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225754/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="http://10.1.0.14:5180/logo/广东卫视.png" group-title="卫视频道",广东卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226360/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="http://10.1.0.14:5180/logo/广东卫视.png" group-title="卫视频道",广东卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226041/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="http://10.1.0.14:5180/logo/广东卫视.png" group-title="卫视频道",广东卫视
+#EXTINF:-1 tvg-id="channel-6e0781f792689c7ddb0e6aa794b8f830" tvg-name="广东卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1914" group-title="卫视频道",广东卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225720/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="http://10.1.0.14:5180/logo/浙江卫视.png" group-title="卫视频道",浙江卫视
+#EXTINF:-1 tvg-id="channel-55cce77599535fe358e9d740c63bc168" tvg-name="浙江卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2348" group-title="卫视频道",浙江卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226331/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="http://10.1.0.14:5180/logo/浙江卫视.png" group-title="卫视频道",浙江卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225750/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="http://10.1.0.14:5180/logo/浙江卫视.png" group-title="卫视频道",浙江卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225780/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="http://10.1.0.14:5180/logo/山东卫视.png" group-title="卫视频道",山东卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226362/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="http://10.1.0.14:5180/logo/山东卫视.png" group-title="卫视频道",山东卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226066/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="http://10.1.0.14:5180/logo/山东卫视.png" group-title="卫视频道",山东卫视
+#EXTINF:-1 tvg-id="channel-1b450e0941f4f8a188ce7c77ac05ebb9" tvg-name="山东卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1850" group-title="卫视频道",山东卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225728/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="http://10.1.0.14:5180/logo/深圳卫视.png" group-title="卫视频道",深圳卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226365/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="http://10.1.0.14:5180/logo/深圳卫视.png" group-title="卫视频道",深圳卫视
+#EXTINF:-1 tvg-id="channel-31bb9b591c5341f3b798e8bf0239b530" tvg-name="深圳卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2402" group-title="卫视频道",深圳卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225712/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="http://10.1.0.14:5180/logo/深圳卫视.png" group-title="卫视频道",深圳卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226069/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="http://10.1.0.14:5180/logo/东方卫视.png" group-title="卫视频道",东方卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226374/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="http://10.1.0.14:5180/logo/东方卫视.png" group-title="卫视频道",东方卫视
+#EXTINF:-1 tvg-id="channel-d56050304ba9a52ef644152c4b32c5e9" tvg-name="东方卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1125" group-title="卫视频道",东方卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225752/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="http://10.1.0.14:5180/logo/东方卫视.png" group-title="卫视频道",东方卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225783/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="http://10.1.0.14:5180/logo/东方卫视.png" group-title="卫视频道",东方卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226055/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="四川卫视" tvg-logo="http://10.1.0.14:5180/logo/四川卫视.png" group-title="卫视频道",四川卫视
+#EXTINF:-1 tvg-id="channel-ba8892ce455842dc67bf0a0272def7fb" tvg-name="四川卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1611" group-title="卫视频道",四川卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226377/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="四川卫视" tvg-logo="http://10.1.0.14:5180/logo/四川卫视.png" group-title="卫视频道",四川卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226035/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="四川卫视" tvg-logo="http://10.1.0.14:5180/logo/四川卫视.png" group-title="卫视频道",四川卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225757/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="http://10.1.0.14:5180/logo/安徽卫视.png" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="channel-74579601d5a7bfe6e8116b94e1f27064" tvg-name="安徽卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1804" group-title="卫视频道",安徽卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225716/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="http://10.1.0.14:5180/logo/安徽卫视.png" group-title="卫视频道",安徽卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226072/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京纪实" tvg-logo="http://10.1.0.14:5180/logo/北京纪实.png" group-title="卫视频道",北京纪实
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225768/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京纪实" tvg-logo="http://10.1.0.14:5180/logo/北京纪实.png" group-title="卫视频道",北京纪实
+#EXTINF:-1 tvg-id="channel-cb6bc2a780dc43db066e9ebf3ed9251f" tvg-name="北京纪实" tvg-logo="http://192.168.31.50:17870/api/logo/id/1373" group-title="卫视频道",北京纪实
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226075/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="上海纪实" tvg-logo="http://10.1.0.14:5180/logo/上海纪实.png" group-title="卫视频道",上海纪实
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225767/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东南卫视" tvg-logo="http://10.1.0.14:5180/logo/东南卫视.png" group-title="卫视频道",东南卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226061/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东南卫视" tvg-logo="http://10.1.0.14:5180/logo/东南卫视.png" group-title="卫视频道",东南卫视
+#EXTINF:-1 tvg-id="channel-ea4a261e543a32f74095624ffc4e3d04" tvg-name="东南卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/1123" group-title="卫视频道",东南卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225739/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="http://10.1.0.14:5180/logo/河北卫视.png" group-title="卫视频道",河北卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226058/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="http://10.1.0.14:5180/logo/河北卫视.png" group-title="卫视频道",河北卫视
+#EXTINF:-1 tvg-id="channel-924f40832fa40de7423635f77ac23dfe" tvg-name="河北卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2286" group-title="卫视频道",河北卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225713/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="http://10.1.0.14:5180/logo/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226052/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="http://10.1.0.14:5180/logo/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
+#EXTINF:-1 tvg-id="channel-f745eae2dbab39bb66a6937299cb2d8c" tvg-name="黑龙江卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/3022" group-title="卫视频道",黑龙江卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225758/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="http://10.1.0.14:5180/logo/湖北卫视.png" group-title="卫视频道",湖北卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226044/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="http://10.1.0.14:5180/logo/湖北卫视.png" group-title="卫视频道",湖北卫视
+#EXTINF:-1 tvg-id="channel-f7c77bc4e302773fdd93aca4a3619f88" tvg-name="湖北卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2433" group-title="卫视频道",湖北卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225708/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="http://10.1.0.14:5180/logo/贵州卫视.png" group-title="地方台",贵州卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225771/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="http://10.1.0.14:5180/logo/贵州卫视.png" group-title="地方台",贵州卫视
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225776/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="http://10.1.0.14:5180/logo/贵州卫视.png" group-title="地方台",贵州卫视
+#EXTINF:-1 tvg-id="live-68" tvg-name="江苏4K" tvg-logo="http://192.168.31.50:17870/api/logo/id/2238" group-title="卫视频道",江苏4K
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226357/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="channel-f3df33f61961bd65c2e2255b4be79178" tvg-name="贵州卫视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2779" group-title="地方台",贵州卫视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225703/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州公共频道" tvg-logo="http://10.1.0.14:5180/logo/贵州公共频道.png" group-title="地方台",贵州公共频道
+#EXTINF:-1 tvg-id="channel-fd77cca47cdce6c02e0c76edee2f295b" tvg-name="贵州公共" tvg-logo="http://192.168.31.50:17870/api/logo/id/2778" group-title="地方台",贵州公共
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225682/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州影视文艺" tvg-logo="http://10.1.0.14:5180/logo/贵州影视文艺.png" group-title="地方台",贵州影视文艺
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225704/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州大众生活" tvg-logo="http://10.1.0.14:5180/logo/贵州大众生活.png" group-title="地方台",贵州大众生活
+#EXTINF:-1 tvg-id="channel-71f003ca788d498dc06c481738a4261c" tvg-name="贵州大众生活" tvg-logo="http://192.168.31.50:17870/api/logo/id/2780" group-title="地方台",贵州大众生活
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225740/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州生态乡村" tvg-logo="http://10.1.0.14:5180/logo/贵州生态乡村.png" group-title="地方台",贵州生态乡村
+#EXTINF:-1 tvg-id="channel-55e4bb6b041c48428adc3bd9a42fde28" tvg-name="贵州生态乡村" tvg-logo="http://192.168.31.50:17870/api/logo/id/2775" group-title="地方台",贵州生态乡村
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225662/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州科教健康" tvg-logo="http://10.1.0.14:5180/logo/贵州科教健康.png" group-title="地方台",贵州科教健康
+#EXTINF:-1 tvg-id="channel-2fb09a4a1750523ac4f313407ae37b4f" tvg-name="贵州科教健康" tvg-logo="http://192.168.31.50:17870/api/logo/id/2783" group-title="地方台",贵州科教健康
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225672/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州经济" tvg-logo="http://10.1.0.14:5180/logo/贵州经济.png" group-title="地方台",贵州经济
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225741/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵州移动电视" tvg-logo="http://10.1.0.14:5180/logo/贵州移动电视.png" group-title="地方台",贵州移动电视
+#EXTINF:-1 tvg-id="live-56" tvg-name="贵州移动电视" tvg-logo="http://192.168.31.50:17870/api/logo/id/2784" group-title="地方台",贵州移动电视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225774/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵阳新闻综合" tvg-logo="http://10.1.0.14:5180/logo/贵阳新闻综合.png" group-title="地方台",贵阳新闻综合
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226037/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵阳新闻综合" tvg-logo="http://10.1.0.14:5180/logo/贵阳新闻综合.png" group-title="地方台",贵阳新闻综合
+#EXTINF:-1 tvg-id="live-57" tvg-name="贵阳综合" tvg-logo="http://192.168.31.50:17870/api/logo/id/2788" group-title="地方台",贵阳综合
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225743/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵阳公共生活" tvg-logo="http://10.1.0.14:5180/logo/贵阳公共生活.png" group-title="地方台",贵阳公共生活
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225684/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵阳生活资讯" tvg-logo="http://10.1.0.14:5180/logo/贵阳生活资讯.png" group-title="地方台",贵阳生活资讯
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225725/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵阳法制频道" tvg-logo="http://10.1.0.14:5180/logo/贵阳法制频道.png" group-title="地方台",贵阳法制频道
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225705/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵阳经济生活" tvg-logo="http://10.1.0.14:5180/logo/贵阳经济生活.png" group-title="地方台",贵阳经济生活
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225715/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="贵安电视台" tvg-logo="http://10.1.0.14:5180/logo/贵安电视台.png" group-title="地方台",贵安电视台
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225683/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="家有购物" tvg-logo="http://10.1.0.14:5180/logo/家有购物.png" group-title="地方台",家有购物
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225742/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="遵义综合" tvg-logo="http://10.1.0.14:5180/logo/遵义综合.png" group-title="地方台",遵义综合
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226026/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="遵义公共" tvg-logo="http://10.1.0.14:5180/logo/遵义公共.png" group-title="地方台",遵义公共
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226028/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="遵义都市" tvg-logo="http://10.1.0.14:5180/logo/遵义都市.png" group-title="地方台",遵义都市
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226051/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="安顺新闻" tvg-logo="http://10.1.0.14:5180/logo/安顺新闻.png" group-title="地方台",安顺新闻
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226054/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="安顺公共" tvg-logo="http://10.1.0.14:5180/logo/安顺公共.png" group-title="地方台",安顺公共
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226034/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="黔南综合" tvg-logo="http://10.1.0.14:5180/logo/黔南综合.png" group-title="地方台",黔南综合
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226022/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="黔南公共" tvg-logo="http://10.1.0.14:5180/logo/黔南公共.png" group-title="地方台",黔南公共
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226025/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="毕节1高清" tvg-logo="http://10.1.0.14:5180/logo/毕节1高清.png" group-title="地方台",毕节1高清
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226002/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="毕节2高清" tvg-logo="http://10.1.0.14:5180/logo/毕节2高清.png" group-title="地方台",毕节2高清
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226021/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="黔西南综合" tvg-logo="http://10.1.0.14:5180/logo/黔西南综合.png" group-title="地方台",黔西南综合
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225995/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="黔西南公共" tvg-logo="http://10.1.0.14:5180/logo/黔西南公共.png" group-title="地方台",黔西南公共
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226003/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="六盘水1" tvg-logo="http://10.1.0.14:5180/logo/六盘水1.png" group-title="地方台",六盘水1
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225772/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="六盘水2" tvg-logo="http://10.1.0.14:5180/logo/六盘水2.png" group-title="地方台",六盘水2
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225773/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="雷山综合" tvg-logo="http://10.1.0.14:5180/logo/雷山综合.png" group-title="地方台",雷山综合
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225998/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="DOXTV" tvg-logo="http://10.1.0.14:5180/logo/DOXTV.png" group-title="地方台",DOXTV
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226048/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="体育赛事" tvg-logo="http://10.1.0.14:5180/logo/体育赛事.png" group-title="地方台",体育赛事
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226081/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="信号测试1" tvg-logo="http://10.1.0.14:5180/logo/信号测试1.png" group-title="其他",信号测试1
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225781/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="信号测试2" tvg-logo="http://10.1.0.14:5180/logo/信号测试2.png" group-title="其他",信号测试2
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226000/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV" tvg-logo="http://10.1.0.14:5180/logo/G+TV.png" group-title="其他",G+TV
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226007/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV" tvg-logo="http://10.1.0.14:5180/logo/G+TV.png" group-title="其他",G+TV
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226019/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV1" tvg-logo="http://10.1.0.14:5180/logo/G+TV1.png" group-title="其他",G+TV1
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226010/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV2" tvg-logo="http://10.1.0.14:5180/logo/G+TV2.png" group-title="其他",G+TV2
+#EXTINF:-1 tvg-id="live-66" tvg-name="G+TV2" group-title="地方台",G+TV2
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226033/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV3" tvg-logo="http://10.1.0.14:5180/logo/G+TV3.png" group-title="其他",G+TV3
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226013/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV4" tvg-logo="http://10.1.0.14:5180/logo/G+TV4.png" group-title="其他",G+TV4
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226014/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV5" tvg-logo="http://10.1.0.14:5180/logo/G+TV5.png" group-title="其他",G+TV5
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226016/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV6" tvg-logo="http://10.1.0.14:5180/logo/G+TV6.png" group-title="其他",G+TV6
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226017/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV7" tvg-logo="http://10.1.0.14:5180/logo/G+TV7.png" group-title="其他",G+TV7
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226020/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV8" tvg-logo="http://10.1.0.14:5180/logo/G+TV8.png" group-title="其他",G+TV8
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226036/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV9" tvg-logo="http://10.1.0.14:5180/logo/G+TV9.png" group-title="其他",G+TV9
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226039/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV10" tvg-logo="http://10.1.0.14:5180/logo/G+TV10.png" group-title="其他",G+TV10
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226042/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="G+TV11" tvg-logo="http://10.1.0.14:5180/logo/G+TV11.png" group-title="其他",G+TV11
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226045/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="BestV" tvg-logo="http://10.1.0.14:5180/logo/BestV.png" group-title="其他",BestV
+#EXTINF:-1 tvg-id="live-67" tvg-name="铜仁" tvg-logo="http://192.168.31.50:17870/api/logo/id/54" group-title="地方台",铜仁
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225775/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="BestV 1" tvg-logo="http://10.1.0.14:5180/logo/BestV 1.png" group-title="其他",BestV 1
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225782/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="BestV 2" tvg-logo="http://10.1.0.14:5180/logo/BestV 2.png" group-title="其他",BestV 2
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225784/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="BestV 3" tvg-logo="http://10.1.0.14:5180/logo/BestV 3.png" group-title="其他",BestV 3
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225786/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="BestV 4" tvg-logo="http://10.1.0.14:5180/logo/BestV 4.png" group-title="其他",BestV 4
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225787/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="BestV 5" tvg-logo="http://10.1.0.14:5180/logo/BestV 5.png" group-title="其他",BestV 5
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225999/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="无线新闻" tvg-logo="http://10.1.0.14:5180/logo/无线新闻.png" group-title="香港",无线新闻
-http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
+#EXTINF:-1 tvg-id="live-58" tvg-name="遵义综合" group-title="地方台",遵义综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226026/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="live-59" tvg-name="安顺新闻" group-title="地方台",安顺新闻
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226054/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="live-60" tvg-name="黔南综合" group-title="地方台",黔南综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226022/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="live-61" tvg-name="毕节新闻综合" group-title="地方台",毕节新闻综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226002/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="live-62" tvg-name="黔西南综合" group-title="地方台",黔西南综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225995/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="live-63" tvg-name="六盘水综合" group-title="地方台",六盘水综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225772/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="live-64" tvg-name="雷山综合" group-title="地方台",雷山综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225998/1/index.m3u8?fmt=ts2hls
